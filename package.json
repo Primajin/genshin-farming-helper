@@ -34,7 +34,7 @@
   ],
   "dependencies": {
     "@emotion/react": "^11.14.0",
-    "@fontsource-variable/material-symbols-outlined": "^5.3.7",
+    "@fontsource-variable/material-symbols-outlined": "^6.0.0",
     "genshin-db": "^5.2.14",
     "prop-types": "^15.8.1",
     "react": "^19.3.0",
@@ -43,7 +43,7 @@
   "devDependencies": {
     "@codecov/vite-plugin": "^2.0.1",
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@vitejs/plugin-react": "^6.1.1",
     "@vitest/coverage-v8": "^5.0.1",
