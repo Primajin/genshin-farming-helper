@@ -23,6 +23,14 @@ exports[`main with pre-saved helpers > renders without crashing 1`] = `
       </div>
       <main>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -2203,6 +2211,14 @@ exports[`main with pre-saved helpers > renders without crashing 1`] = `
       </video>
     </div>
     <main>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
+      </button>
       <button
         aria-label="Make fullscreen"
         class="material-symbols-outlined css-cjlyyg"
@@ -4442,6 +4458,14 @@ exports[`main with pre-saved helpers > renders without crashing 2`] = `
       </div>
       <main>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -6555,6 +6579,14 @@ exports[`main with pre-saved helpers > renders without crashing 2`] = `
       </video>
     </div>
     <main>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
+      </button>
       <button
         aria-label="Make fullscreen"
         class="material-symbols-outlined css-cjlyyg"

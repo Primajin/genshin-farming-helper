@@ -23,6 +23,14 @@ exports[`main > renders without crashing 1`] = `
       </div>
       <main>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -774,6 +782,14 @@ exports[`main > renders without crashing 1`] = `
       </video>
     </div>
     <main>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
+      </button>
       <button
         aria-label="Make fullscreen"
         class="material-symbols-outlined css-cjlyyg"
@@ -1574,6 +1590,14 @@ exports[`main > renders without crashing and all them buttons clicked 1`] = `
           type="button"
         >
           bedtime_off
+        </button>
+        <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
         </button>
         <button
           aria-label="Make fullscreen"
@@ -2559,6 +2583,14 @@ exports[`main > renders without crashing and all them buttons clicked 1`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Make fullscreen"
@@ -3603,6 +3635,14 @@ exports[`main > renders without crashing and all them buttons clicked 2`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -4586,6 +4626,14 @@ exports[`main > renders without crashing and all them buttons clicked 2`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Make fullscreen"
@@ -5630,6 +5678,14 @@ exports[`main > renders without crashing and all them buttons clicked 3`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -6613,6 +6669,14 @@ exports[`main > renders without crashing and all them buttons clicked 3`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Make fullscreen"
@@ -7657,6 +7721,14 @@ exports[`main > renders without crashing and all them buttons clicked 4`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Make fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Make fullscreen"
@@ -8399,6 +8471,14 @@ exports[`main > renders without crashing and all them buttons clicked 4`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Make fullscreen"
@@ -9202,6 +9282,14 @@ exports[`main > renders without crashing and all them buttons clicked 5`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Exit fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Exit fullscreen"
@@ -9944,6 +10032,14 @@ exports[`main > renders without crashing and all them buttons clicked 5`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Exit fullscreen"
@@ -10747,6 +10843,14 @@ exports[`main > renders without crashing and all them buttons clicked 6`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Exit fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Exit fullscreen"
@@ -11489,6 +11593,14 @@ exports[`main > renders without crashing and all them buttons clicked 6`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Exit fullscreen"
@@ -12292,6 +12404,14 @@ exports[`main > renders without crashing and all them buttons clicked 7`] = `
           bedtime
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Exit fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Exit fullscreen"
@@ -13034,6 +13154,14 @@ exports[`main > renders without crashing and all them buttons clicked 7`] = `
         type="button"
       >
         bedtime
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Exit fullscreen"
@@ -13837,6 +13965,14 @@ exports[`main > renders without crashing and all them buttons clicked 8`] = `
           bedtime_off
         </button>
         <button
+          aria-label="Import .GOOD inventory"
+          class="material-symbols-outlined css-vd3l9u"
+          title="Import .GOOD inventory"
+          type="button"
+        >
+          upload_file
+        </button>
+        <button
           aria-label="Exit fullscreen"
           class="material-symbols-outlined css-cjlyyg"
           title="Exit fullscreen"
@@ -14579,6 +14715,14 @@ exports[`main > renders without crashing and all them buttons clicked 8`] = `
         type="button"
       >
         bedtime_off
+      </button>
+      <button
+        aria-label="Import .GOOD inventory"
+        class="material-symbols-outlined css-vd3l9u"
+        title="Import .GOOD inventory"
+        type="button"
+      >
+        upload_file
       </button>
       <button
         aria-label="Exit fullscreen"
