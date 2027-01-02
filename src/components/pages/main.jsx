@@ -13,9 +13,11 @@ import storage from 'utils/local-storage.js';
 import theme from 'theme/index.js';
 import {breakpoints, up} from 'utils/theming.js';
 import {fullscreenElement, toggleFullscreen} from 'utils/fullscreen.js';
+import {applyGoodImport, parseGoodPayload} from 'utils/good-import.js';
 import {getConsecutiveTierIds} from 'utils/materials.js';
 import {releaseWakeLock, requestWakeLock} from 'utils/wake-lock.js';
 import ItemCategories from 'components/organisms/item-categories.jsx';
+import ImportModal from 'components/organisms/import-modal.jsx';
 import PresetModal from 'components/organisms/preset-modal.jsx';
 import FarmHelper from 'components/organisms/farm-helper.jsx';
 
@@ -139,6 +141,10 @@ const toggleFullScreen = css`
 	right: 20px;
 `;
 
+const openImport = css`
+	right: 60px;
+`;
+
 const helperList = css`
 		display: flex;
 		flex-wrap: wrap;
@@ -209,6 +215,8 @@ export default function Main() {
 	const [fullScreen, setFullScreen] = useState(false);
 	const [wakeLockSentinel, setWakeLockSentinel] = useState(null);
 	const [isPresetModalOpen, setIsPresetModalOpen] = useState(false);
+	const [isImportModalOpen, setIsImportModalOpen] = useState(false);
+	const [importRevision, setImportRevision] = useState(0);
 
 	const onRemove = itemId => {
 		const storageState = storage.load();
@@ -251,7 +259,7 @@ export default function Main() {
 	// Create the FarmHelper components from the data
 	const farmHelperList = farmHelperData.map(({itemId, config, category}) => {
 		const goalKey = `${config?.tierOneGoal || ''}-${config?.tierTwoGoal || ''}-${config?.tierThreeGoal || ''}-${config?.tierFourGoal || ''}`;
-		const key = `${itemId}-${goalKey}`;
+		const key = `${itemId}-${goalKey}-${importRevision}`;
 
 		return (
 			<FarmHelper
@@ -630,6 +638,26 @@ export default function Main() {
 		setFarmHelperData(rebuildHelperList(savedHelpers));
 	}, [findPreset, applyPresetToHelpers, rebuildHelperList]);
 
+	const onGoodImport = useCallback((jsonText, {addUntracked}) => {
+		const goodPayload = parseGoodPayload(jsonText);
+		const storageState = storage.load();
+		const existingHelpers = storageState?.helpers ?? {};
+		const result = applyGoodImport({
+			goodPayload,
+			materials,
+			existingHelpers,
+			addUntracked,
+		});
+
+		if (result.updatedCount > 0 || result.addedCount > 0) {
+			storage.save({...storageState, helpers: result.helpers});
+			setFarmHelperData(rebuildHelperList(result.helpers));
+			setImportRevision(previous => previous + 1);
+		}
+
+		return result;
+	}, [rebuildHelperList]);
+
 	// Initialize empty storage on first mount if nothing has been saved yet
 	useEffect(() => {
 		if (!storage.load()) {
@@ -720,6 +748,16 @@ export default function Main() {
 				)}
 				<button
 					className='material-symbols-outlined'
+					css={[actions, metaKeys, openImport]}
+					title='Import .GOOD inventory'
+					aria-label='Import .GOOD inventory'
+					type='button'
+					onClick={() => setIsImportModalOpen(true)}
+				>
+					upload_file
+				</button>
+				<button
+					className='material-symbols-outlined'
 					css={[actions, metaKeys, toggleFullScreen]}
 					title={fullScreen ? 'Exit fullscreen' : 'Make fullscreen'}
 					aria-label={fullScreen ? 'Exit fullscreen' : 'Make fullscreen'}
@@ -749,6 +787,12 @@ export default function Main() {
 				activePresets={activePresets}
 				onClose={() => setIsPresetModalOpen(false)}
 				onPresetChange={onPresetChange}
+			/>
+			<ImportModal
+				isOpen={isImportModalOpen}
+				hasTrackedItems={hasItems}
+				onClose={() => setIsImportModalOpen(false)}
+				onImport={onGoodImport}
 			/>
 		</>
 	);
